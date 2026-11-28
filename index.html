@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Haoyi (@WHY-0318) — Developer Portfolio &amp; Repositories</title>
+    <meta
+      name="description"
+      content="Personal portfolio and live GitHub repository showcase for Haoyi (@WHY-0318), powered by the 28-11 repository."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Home">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-name">Haoyi</span>
+          <span class="brand-handle mono">@WHY-0318</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#featured">Featured</a>
+          <a href="#repositories">Repositories</a>
+          <a href="#activity">Activity</a>
+          <a href="#connect">Connect</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            id="refreshBtn"
+            class="icon-btn"
+            type="button"
+            title="Sync latest data from GitHub"
+            aria-label="Sync latest data from GitHub"
+          >
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+              <polyline points="21 3 21 9 15 9" />
+            </svg>
+            <span class="btn-label">Sync</span>
+          </button>
+
+          <button
+            id="themeToggle"
+            class="icon-btn"
+            type="button"
+            title="Toggle color theme"
+            aria-label="Toggle color theme"
+          >
+            <svg id="themeIconSun" class="hidden" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+            <svg id="themeIconMoon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="status-pill" id="syncStatus">
+              <span class="status-indicator" aria-hidden="true"></span>
+              <span id="syncStatusText">Connecting to GitHub (@WHY-0318)…</span>
+            </div>
+
+            <h1>
+              Building thoughtful software,
+              <span class="serif-accent">one commit at a time.</span>
+            </h1>
+
+            <p id="profileBio" class="hero-lead">
+              Welcome to Haoyi's developer space—connected directly to
+              <a href="https://github.com/WHY-0318/28-11" target="_blank" rel="noreferrer">WHY-0318/28-11</a>
+              and live-synced with public GitHub repositories, languages, and recent activity.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#repositories">Explore Repositories</a>
+              <a
+                id="githubProfileLink"
+                class="btn btn-secondary"
+                href="https://github.com/WHY-0318"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub Profile ↗
+              </a>
+            </div>
+          </div>
+
+          <aside class="profile-card" aria-label="GitHub profile summary">
+            <div class="profile-head">
+              <img
+                id="profileAvatar"
+                class="avatar"
+                src="https://avatars.githubusercontent.com/u/276535852?v=4"
+                alt="Haoyi GitHub avatar"
+                width="72"
+                height="72"
+              />
+              <div>
+                <h2 id="profileName" class="profile-name">Haoyi</h2>
+                <p id="profileLogin" class="profile-handle mono">@WHY-0318</p>
+                <p id="profileMeta" class="profile-meta">GitHub member since 2026</p>
+              </div>
+            </div>
+
+            <dl class="stats-grid">
+              <div class="stat-box">
+                <dt>Repositories</dt>
+                <dd id="statRepos">1</dd>
+              </div>
+              <div class="stat-box">
+                <dt>Total Stars</dt>
+                <dd id="statStars">0</dd>
+              </div>
+              <div class="stat-box">
+                <dt>Followers</dt>
+                <dd id="statFollowers">0</dd>
+              </div>
+              <div class="stat-box">
+                <dt>Following</dt>
+                <dd id="statFollowing">0</dd>
+              </div>
+            </dl>
+
+            <div class="profile-footer">
+              <span class="mono">Source repo:</span>
+              <a
+                class="mono"
+                href="https://github.com/WHY-0318/28-11"
+                target="_blank"
+                rel="noreferrer"
+              >
+                WHY-0318/28-11
+              </a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="featured" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow mono">01 / CONNECTED REPOSITORY</p>
+              <h2>Featured Project</h2>
+            </div>
+            <p class="section-sub">
+              This site is hosted directly from <code>WHY-0318/28-11</code> and inspects live repository metadata.
+            </p>
+          </div>
+
+          <div id="featuredCard" class="featured-card">
+            <div class="featured-main">
+              <div class="featured-badges">
+                <span class="badge badge-accent">Primary Repo</span>
+                <span id="featuredBranch" class="badge mono">main</span>
+                <span id="featuredVisibility" class="badge mono">public</span>
+              </div>
+              <h3 id="featuredTitle" class="featured-title">WHY-0318 / 28-11</h3>
+              <p id="featuredDesc" class="featured-desc">
+                Personal portfolio and live GitHub repository showcase built with zero-dependency HTML, CSS, and JavaScript.
+              </p>
+              <div class="featured-actions">
+                <button id="featuredInspectBtn" class="btn btn-primary" type="button">
+                  Inspect README &amp; Details
+                </button>
+                <a
+                  id="featuredRepoLink"
+                  class="btn btn-secondary"
+                  href="https://github.com/WHY-0318/28-11"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Open on GitHub ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="featured-metrics">
+              <div class="metric-row">
+                <span>Primary Stack</span>
+                <strong id="featuredLang" class="mono">HTML / CSS / JS</strong>
+              </div>
+              <div class="metric-row">
+                <span>Stars</span>
+                <strong id="featuredStars" class="mono">0</strong>
+              </div>
+              <div class="metric-row">
+                <span>Forks</span>
+                <strong id="featuredForks" class="mono">0</strong>
+              </div>
+              <div class="metric-row">
+                <span>Last Updated</span>
+                <strong id="featuredUpdated" class="mono">Just now</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="repositories" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow mono">02 / LIVE CATALOG</p>
+              <h2>Repositories</h2>
+            </div>
+            <p class="section-sub">
+              Automatically fetched from <code>api.github.com/users/WHY-0318/repos</code>. Click any card to inspect its README.
+            </p>
+          </div>
+
+          <div class="controls-bar">
+            <label class="search-field">
+              <span class="sr-only">Search repositories</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <input
+                id="repoSearch"
+                type="search"
+                placeholder="Filter by name, description, or topic…"
+                autocomplete="off"
+              />
+            </label>
+
+            <div class="controls-right">
+              <label class="select-wrap">
+                <span class="sr-only">Sort repositories</span>
+                <select id="repoSort">
+                  <option value="updated">Recently updated</option>
+                  <option value="stars">Most stars</option>
+                  <option value="name">Name (A–Z)</option>
+                </select>
+              </label>
+
+              <label class="checkbox-pill">
+                <input id="includeForks" type="checkbox" checked />
+                <span>Include forks</span>
+              </label>
+            </div>
+          </div>
+
+          <div id="languageFilters" class="filter-pills" role="group" aria-label="Filter by language"></div>
+
+          <div id="repoGrid" class="repo-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="activity" class="section">
+        <div class="container insights-grid">
+          <div class="panel">
+            <div class="panel-header">
+              <p class="eyebrow mono">03 / LANGUAGES</p>
+              <h3>Repository Breakdown</h3>
+            </div>
+            <div id="langBar" class="lang-bar" aria-hidden="true"></div>
+            <ul id="langLegend" class="lang-legend"></ul>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <p class="eyebrow mono">04 / RECENT EVENTS</p>
+              <h3>GitHub Activity</h3>
+            </div>
+            <ul id="activityList" class="activity-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="connect" class="section">
+        <div class="container">
+          <div class="connect-box">
+            <div>
+              <p class="eyebrow mono">05 / GET IN TOUCH</p>
+              <h2>Open to collaborating and building new ideas.</h2>
+              <p class="section-sub">
+                Follow along on GitHub or customize <code>SITE_CONFIG</code> in <code>app.js</code> to add your email, bio, and social links.
+              </p>
+            </div>
+            <div class="connect-actions">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/WHY-0318"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Follow @WHY-0318 ↗
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="https://github.com/WHY-0318/28-11/issues/new"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Open an Issue
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="footerYear"></span> Haoyi (<a href="https://github.com/WHY-0318" target="_blank" rel="noreferrer">@WHY-0318</a>).
+        </p>
+        <p class="mono">
+          Synced with <a href="https://github.com/WHY-0318/28-11" target="_blank" rel="noreferrer">WHY-0318/28-11</a>
+        </p>
+      </div>
+    </footer>
+
+    <dialog id="repoModal" class="repo-modal" aria-labelledby="modalTitle">
+      <div class="modal-shell">
+        <div class="modal-header">
+          <div>
+            <p id="modalSubtitle" class="eyebrow mono">Repository Inspector</p>
+            <h3 id="modalTitle">Repository</h3>
+          </div>
+          <button id="modalCloseBtn" class="icon-btn" type="button" aria-label="Close modal">
+            ✕
+          </button>
+        </div>
+
+        <div id="modalMeta" class="modal-meta"></div>
+
+        <div class="modal-body">
+          <div class="readme-header mono">README.md</div>
+          <div id="modalReadme" class="readme-content">Loading README…</div>
+        </div>
+
+        <div class="modal-footer">
+          <a id="modalGithubLink" class="btn btn-primary" href="#" target="_blank" rel="noreferrer">
+            Open on GitHub ↗
+          </a>
+          <a id="modalHomepageLink" class="btn btn-secondary hidden" href="#" target="_blank" rel="noreferrer">
+            Live Site ↗
+          </a>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
